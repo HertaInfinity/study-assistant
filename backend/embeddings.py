@@ -37,7 +37,8 @@ def index_chunks(chunks):
             metadatas=[
 
                 {
-                    "page":chunk["page"]
+                    "page":chunk["page"],
+                    "source": chunk.get("source", "")
                 }
 
             ]
